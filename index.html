@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Not a Line. A Landscape. — The Margins, Degree of Interest</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal: #1B4B4A; --terra: #C2533A; --amber: #C47D2B;
+    --cream: #F5EDE0; --ivory: #FAF6F0; --charcoal: #2C2C2C;
+    --grey: #8A837A; --rule: #D4CFC8; --white: #FDFCFA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--white); color: var(--charcoal); -webkit-font-smoothing: antialiased; }
+
+  .site-header {
+    background: var(--teal);
+    padding: 24px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .site-header-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #fff;
+    letter-spacing: 0.02em;
+  }
+  .site-header-section {
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+    font-weight: 500;
+  }
+  .header-bar-line {
+    width: 100%;
+    height: 3px;
+    background: var(--terra);
+  }
+
+  .article-wrap {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 64px 40px 100px;
+  }
+
+  .series-tag {
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--terra);
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 6vw, 46px);
+    font-weight: 400;
+    color: var(--charcoal);
+    line-height: 1.12;
+    margin-bottom: 18px;
+  }
+
+  .subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2.5vw, 22px);
+    font-style: italic;
+    color: var(--grey);
+    line-height: 1.6;
+    margin-bottom: 36px;
+  }
+
+  .meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 48px;
+  }
+  .meta-author { font-size: 13px; font-weight: 500; color: var(--charcoal); }
+  .meta-detail { font-size: 12px; color: var(--grey); }
+  .meta-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--rule); flex-shrink: 0; }
+
+  .lecture-link {
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 52px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+  .lecture-link:hover { opacity: 0.85; }
+  .lecture-link-label {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--teal);
+    margin-bottom: 5px;
+  }
+  .lecture-link-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    color: var(--charcoal);
+  }
+  .lecture-icon {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(27,75,74,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+
+  .body-text p {
+    font-size: 17px;
+    color: var(--charcoal);
+    line-height: 1.85;
+    margin-bottom: 30px;
+  }
+
+  .pull-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(21px, 3vw, 27px);
+    font-style: italic;
+    color: var(--teal);
+    line-height: 1.55;
+    padding: 36px 0;
+    border-top: 2px solid var(--teal);
+    border-bottom: 2px solid var(--teal);
+    margin: 52px 0;
+  }
+
+  .section-break {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 52px 0 40px;
+  }
+  .section-break-line { flex: 1; height: 1px; background: var(--rule); }
+  .section-break-mark { width: 6px; height: 6px; border-radius: 50%; background: var(--terra); flex-shrink: 0; }
+
+  .end-note {
+    background: var(--ivory);
+    border-radius: 8px;
+    padding: 32px 36px;
+    margin-top: 60px;
+  }
+  .end-note-label {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--grey);
+    margin-bottom: 18px;
+  }
+  .end-note-item {
+    font-size: 14px;
+    color: var(--charcoal);
+    line-height: 1.75;
+    margin-bottom: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid rgba(212,207,200,0.4);
+  }
+  .end-note-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+  .end-note-item strong { color: var(--teal); font-weight: 500; }
+
+  .table-prompt {
+    background: var(--teal);
+    border-radius: 8px;
+    padding: 32px 36px;
+    margin-top: 16px;
+  }
+  .table-prompt-label {
+    font-size: 10px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: rgba(255,255,255,0.45);
+    margin-bottom: 12px;
+  }
+  .table-prompt-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(18px, 2.5vw, 22px);
+    font-style: italic;
+    color: #fff;
+    line-height: 1.6;
+  }
+
+  .site-footer {
+    background: var(--charcoal);
+    padding: 40px;
+    text-align: center;
+    margin-top: 60px;
+  }
+  .footer-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    color: var(--cream);
+    margin-bottom: 8px;
+  }
+  .footer-bar {
+    width: 20px;
+    height: 1.5px;
+    background: var(--terra);
+    margin: 0 auto 10px;
+  }
+  .footer-sub {
+    font-size: 10px;
+    color: var(--grey);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  @media (max-width: 560px) {
+    .site-header { padding: 20px 24px; }
+    .article-wrap { padding: 48px 24px 80px; }
+    .end-note { padding: 24px; }
+    .table-prompt { padding: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="site-header">
+    <div class="site-header-name">Degree of Interest</div>
+    <div class="site-header-section">The Margins</div>
+  </div>
+  <div class="header-bar-line"></div>
+</header>
+
+<main class="article-wrap">
+
+  <div class="series-tag">The Margins — Following Sam Murray's Lecture</div>
+
+  <h1>Not a Line.<br>A Landscape.</h1>
+
+  <div class="subtitle">On consent as a spectrum — and what it means to locate yourself honestly within it.</div>
+
+  <div class="meta">
+    <div>
+      <div class="meta-author">Degree of Interest</div>
+      <div class="meta-detail">The Margins &middot; 8 min read</div>
+    </div>
+    <div class="meta-dot"></div>
+    <div class="meta-detail">Following: In Conversation with Consent &mdash; Sam Murray</div>
+  </div>
+
+  <div class="lecture-link">
+    <div class="lecture-icon">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+        <polygon points="3,2 12,7 3,12" fill="#1B4B4A"/>
+      </svg>
+    </div>
+    <div>
+      <div class="lecture-link-label">Watch the lecture first</div>
+      <div class="lecture-link-title">In Conversation with Consent &mdash; Sam Murray &middot; The Archive</div>
+    </div>
+  </div>
+
+  <div class="body-text">
+
+    <p>We have been taught to think about consent as a threshold. A line you either cross or you don't. A yes or a no &mdash; preferably spoken clearly, preferably at the start, preferably once.</p>
+
+    <p>The law thinks about it this way. The cultural conversation, despite years of nuance, still largely thinks about it this way. Even our most well-intentioned education tends to draw the same binary: on one side of the line, consent. On the other, its absence.</p>
+
+    <p>But anyone who has spent time honestly examining their own intimate life will tell you that this map doesn't match the territory.</p>
+
+    <p>Consent, in practice, is not a line. It is a landscape. And most of us spend our intimate lives navigating terrain we were never given language to describe.</p>
+
+    <div class="section-break">
+      <div class="section-break-line"></div>
+      <div class="section-break-mark"></div>
+      <div class="section-break-line"></div>
+    </div>
+
+    <p>Sam Murray's lecture opened something important: the idea that consent exists on a spectrum, and that where we locate ourselves on that spectrum at any given moment is shaped by far more than a simple want or don't want. It is shaped by context. By history. By the particular texture of a relationship. By what we believe we are allowed to feel.</p>
+
+    <p>The spectrum, as she articulated it, runs something like this: at one end, enthusiastic desire &mdash; a clear, embodied yes that arrives without ambiguity. At the other, outright refusal. But between these poles lies an enormous amount of human experience that we rarely discuss with any precision: reluctant agreement, compliant silence, resigned acquiescence, going along with something because the alternative feels more complicated than the thing itself.</p>
+
+    <p>None of this middle ground is straightforwardly consent. None of it is straightforwardly its opposite either. It is something more uncomfortable: experience that resists easy categorisation and asks us to look more carefully.</p>
+
+    <div class="pull-quote">
+      The question is not only what did we agree to &mdash; but what were the conditions under which we agreed, and what did we believe would happen if we didn't.
+    </div>
+
+    <p>This is where the spectrum becomes genuinely difficult. Because most of us have, at some point, said yes to something we didn't particularly want. Not because we were coerced in any legal sense. Not because we felt threatened. But because we were tired, or obliging, or afraid of disappointing someone, or had not yet learned that our own desire was a legitimate factor in the equation.</p>
+
+    <p>We said yes, and we meant it &mdash; in the limited sense that we were not saying no. But we were not present in the full sense of the word. We were absent from ourselves, in the service of keeping something smooth.</p>
+
+    <div class="section-break">
+      <div class="section-break-line"></div>
+      <div class="section-break-mark"></div>
+      <div class="section-break-line"></div>
+    </div>
+
+    <p>The psychologist Emily Nagoski writes about the concept of &ldquo;willingness&rdquo; as distinct from &ldquo;wanting&rdquo; &mdash; the idea that we can choose to engage with something that our body is not spontaneously reaching for, and that this can be a valid form of consent when it is genuinely chosen rather than defaulted into. The distinction matters. Willingness selected freely, from a full range of options, is different from willingness that arrives because the other options feel unavailable.</p>
+
+    <p>This is one of the sharpest questions the spectrum asks us: how free was the choice? Not in a legal sense, but in a felt one. When you said yes, did you experience the no as genuinely available to you? Did you believe it would be received without consequence? Did you trust that your reluctance, had you voiced it, would have been met with curiosity rather than pressure?</p>
+
+    <p>For many women, the honest answer is: not always. Not because the people they were with were necessarily bad people, but because we have been cultured out of the expectation that our hesitation deserves to be honoured. We learn early that smooth agreement is easier than stated reluctance. We learn that desire, to be acceptable, should be responsive rather than initiating. We learn to locate our sexual selves in relation to someone else's want rather than our own.</p>
+
+    <p>The spectrum doesn't just describe where we are. It reveals how we got there.</p>
+
+    <div class="section-break">
+      <div class="section-break-line"></div>
+      <div class="section-break-mark"></div>
+      <div class="section-break-line"></div>
+    </div>
+
+    <p>There is a particular discomfort that arises when we try to locate past experiences on this spectrum honestly. Some things that felt fine at the time look different in retrospect &mdash; not because our memories have been revised, but because we now have language we didn't have then. We can name, now, what it means to go along with something from a place of obligation rather than desire. We can recognise, now, the particular flatness of an experience entered into without genuine enthusiasm.</p>
+
+    <p>This retrospective clarity can be destabilising. It can make women feel they have retroactively wronged themselves, or that they must now categorise experiences they'd rather leave as they were. But that is not, I think, the point.</p>
+
+    <p>The point of the spectrum is not to relitigate the past. It is to give us better instruments for the present. To ask: right now, in this moment, where am I? Am I here because I want to be here, in a full and embodied sense? Or am I here because the alternative felt more difficult to negotiate? And if it's the latter &mdash; what would it look like to say so?</p>
+
+    <div class="pull-quote">
+      Naming where you are on the spectrum is not a complaint. It is, in fact, the beginning of a more honest kind of intimacy.
+    </div>
+
+    <p>This is the practice that the spectrum makes possible, and it is a genuinely demanding one. It requires a degree of self-knowledge that most of us are still developing. It requires the belief that our internal experience is relevant information, not just to us, but to the people we are intimate with. And it requires the courage to say something that might be inconvenient &mdash; I'm not sure, I'm not quite there, I'd rather not &mdash; and to trust that this honesty will be received as a gift rather than a rejection.</p>
+
+    <div class="section-break">
+      <div class="section-break-line"></div>
+      <div class="section-break-mark"></div>
+      <div class="section-break-line"></div>
+    </div>
+
+    <p>What Sam's lecture gestured toward, and what the spectrum makes explicit, is that consent is not a form you fill in at the start of an interaction. It is a living thing. It moves. It changes based on mood, on energy, on what happened earlier in the day, on how safe you feel in a given moment, on whether you slept, on whether you feel seen.</p>
+
+    <p>A yes given at one moment can become a quiet no by the time the moment arrives. This is not inconsistency or irrationality. It is the simple truth that we are not static beings, and that real consent &mdash; consent that is worth anything &mdash; has to account for that.</p>
+
+    <p>The harder, more interesting question is not whether we understand this in principle. Most of us do. The harder question is whether we have built relationships and built selves capable of navigating it in practice. Whether we can say, in the middle of something: actually, I've changed, I've gone somewhere else. And whether the people we are with can receive that without treating it as a rupture.</p>
+
+    <p>The spectrum is not just a framework for understanding consent. It is a map of what it would take to be fully honest in intimacy. And for most of us, drawing that map is the work of a lifetime.</p>
+
+  </div>
+
+  <div class="end-note">
+    <div class="end-note-label">Further reading &mdash; from The Shelf</div>
+    <div class="end-note-item"><strong>Come As You Are</strong> &mdash; Emily Nagoski. The most rigorous and readable account of female desire available. Her framework of wanting vs. willingness is the clearest extension of Sam's spectrum thinking.</div>
+    <div class="end-note-item"><strong>Untrue</strong> &mdash; Wednesday Martin. On female desire, autonomy, and the gap between what we are told we want and what we actually do.</div>
+    <div class="end-note-item"><strong>The Consent</strong> &mdash; Vanessa Springora. A memoir that sits at the sharp end of this conversation &mdash; what happens when the conditions of agreement are systematically obscured.</div>
+  </div>
+
+  <div class="table-prompt">
+    <div class="table-prompt-label">Bring this to The Table</div>
+    <div class="table-prompt-text">When you locate yourself honestly on the consent spectrum, what are you most aware of &mdash; what you want, or what you believe you're allowed to want? And are those the same thing?</div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-name">Degree of Interest</div>
+  <div class="footer-bar"></div>
+  <div class="footer-sub">The Margins &mdash; Following Sam Murray</div>
+</footer>
+
+</body>
+</html>
