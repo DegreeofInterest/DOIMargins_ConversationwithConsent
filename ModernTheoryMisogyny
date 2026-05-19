@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The System You Were Born Into — The Margins — Degree of Interest</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --teal: #1B4B4A; --terracotta: #C2533A; --cream: #F5EDE0; --charcoal: #2C2C2C; --warm-grey: #8A837A; --light-grey: #D4CFC8; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'DM Sans', sans-serif; background: #FDFCFA; color: var(--charcoal); -webkit-font-smoothing: antialiased; }
+  @media (max-width: 768px) { .top-bar { padding: 12px 20px !important; } .top-nav { display: none !important; } .article-header, .article-body, .breadcrumb { padding-left: 20px !important; padding-right: 20px !important; } .article-header h1 { font-size: 32px !important; } .pull-quote p { font-size: 20px !important; } .essay-text { font-size: 18px !important; } }
+</style>
+</head>
+<body>
+
+<div class="top-bar" style="background: #1B4B4A; padding: 12px 40px; display: flex; justify-content: space-between; align-items: center;">
+  <div style="display: flex; align-items: center; gap: 12px;">
+    <span style="font-family: 'Playfair Display', serif; font-size: 15px; color: #fff; letter-spacing: 0.02em;">Degree of Interest</span>
+    <span style="width: 14px; height: 1.5px; background: #C2533A; display: block;"></span>
+    <span style="font-size: 11px; color: #F5EDE0; opacity: 0.7; letter-spacing: 0.06em;">THE MARGINS</span>
+  </div>
+  <div class="top-nav" style="display: flex; gap: 20px; align-items: center;">
+    <span style="font-size: 11px; color: #F5EDE0; opacity: 0.5; letter-spacing: 0.06em;">THE ARCHIVE</span>
+    <span style="font-size: 11px; color: #C2533A; letter-spacing: 0.06em; font-weight: 500;">THE MARGINS</span>
+    <span style="font-size: 11px; color: #F5EDE0; opacity: 0.5; letter-spacing: 0.06em;">THE TABLE</span>
+    <span style="font-size: 11px; color: #F5EDE0; opacity: 0.5; letter-spacing: 0.06em;">THE SHELF</span>
+  </div>
+</div>
+
+<div class="breadcrumb" style="max-width: 680px; margin: 0 auto; padding: 24px 40px 0;">
+  <div style="font-size: 11px; color: #8A837A; letter-spacing: 0.04em;">
+    <span style="opacity: 0.6;">The Margins</span>
+    <span style="margin: 0 8px; opacity: 0.4;">/</span>
+    <span style="opacity: 0.6;">The Lens Series</span>
+    <span style="margin: 0 8px; opacity: 0.4;">/</span>
+    <span>Essay</span>
+  </div>
+</div>
+
+<div class="article-header" style="max-width: 680px; margin: 0 auto; padding: 40px 40px 0;">
+  <div style="font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: #C2533A; font-weight: 500; margin-bottom: 20px;">FROM THE MARGINS &mdash; THE LENS SERIES</div>
+  <h1 style="font-family: 'Playfair Display', serif; font-size: 42px; font-weight: 400; color: #2C2C2C; margin: 0; line-height: 1.18; max-width: 580px;">The System You Were Born Into</h1>
+  <div style="width: 36px; height: 2.5px; background: #1B4B4A; margin-top: 24px; margin-bottom: 24px; border-radius: 1px;"></div>
+  <p style="font-family: 'Cormorant Garamond', serif; font-size: 20px; color: #2C2C2C; line-height: 1.6; margin: 0 0 32px; opacity: 0.85; max-width: 560px;">After Devon Oakley's lecture on the origins and mechanics of misogyny, a few thoughts on what changes when you stop thinking of it as an attitude &mdash; and start seeing the architecture.</p>
+  <div style="display: flex; gap: 16px; align-items: center; padding-bottom: 32px; border-bottom: 1px solid #D4CFC8;">
+    <div style="width: 48px; height: 48px; border-radius: 50%; background: #F5EDE0; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+      <span style="font-family: 'Playfair Display', serif; font-size: 18px; color: #1B4B4A;">CS</span>
+    </div>
+    <div>
+      <div style="font-size: 14px; color: #2C2C2C; font-weight: 500;">Cally Stewart</div>
+      <div style="font-size: 12px; color: #8A837A;">Founder, Degree of Interest</div>
+    </div>
+  </div>
+  <div style="display: flex; gap: 16px; align-items: center; padding: 16px 0 0; flex-wrap: wrap;">
+    <span style="font-size: 11px; color: #8A837A;">8 min read</span>
+    <span style="font-size: 11px; color: #8A837A;">&middot;</span>
+    <span style="font-size: 11px; color: #8A837A;">The Lens Series</span>
+  </div>
+</div>
+
+<div class="article-body" style="max-width: 680px; margin: 0 auto; padding: 48px 40px 0;">
+
+  <div class="essay-text" style="font-family: 'Cormorant Garamond', serif; font-size: 19.5px; color: #2C2C2C; line-height: 1.85;">
+    <p style="margin: 0 0 28px;">I need to be honest about something before I start.</p>
+    <p style="margin: 0 0 28px;">I went into Devon Oakley's lecture thinking I understood misogyny. Properly understood it. I've read the books, had the arguments, posted the posts. I've felt the anger in exactly the right places and worn it like a badge. I know what misogyny looks like. I've been on the receiving end of it often enough.</p>
+    <p style="margin: 0 0 28px;">And then Devon spent an hour quietly, rigorously, and without any drama at all, dismantling almost everything I thought I knew &mdash; and rebuilding it into something so much more useful that I've barely stopped thinking about it since.</p>
+    <p style="margin: 0 0 28px;">That's the thing about genuinely expert-led learning. It doesn't confirm what you already believe. It gives you a better framework for understanding it. Sometimes that's uncomfortable. This was.</p>
+  </div>
+
+  <div style="text-align: center; margin: 40px 0; color: #D4CFC8; letter-spacing: 0.3em;">&middot; &middot; &middot;</div>
+
+  <div class="essay-text" style="font-family: 'Cormorant Garamond', serif; font-size: 19.5px; color: #2C2C2C; line-height: 1.85;">
+    <p style="margin: 0 0 28px;">Let's start where Devon started. With a word.</p>
+    <p style="margin: 0 0 28px;">Misogyny. We reach for it constantly &mdash; when a woman is dismissed, undermined, punished for being too much or not enough. It's become shorthand for a feeling: something is wrong here, something is sexist, something is unfair.</p>
+    <p style="margin: 0 0 28px;">But Devon asked a question that stopped the room: what does the word actually mean? Not emotionally. Not colloquially. Precisely. In a way that makes it useful, rather than just expressive.</p>
+    <p style="margin: 0 0 28px;">The etymology is ancient Greek. <em>Miso</em> &mdash; to hate. <em>Gyne</em> &mdash; woman. Hatred of women. And for centuries, that's exactly how it was framed: as a feeling inside individual men. A psychological disposition. The problem of bad men, doing bad things.</p>
+    <p style="margin: 0 0 28px;">Devon traced this framing through history and then showed us, clearly and without fuss, why it's fundamentally insufficient.</p>
+    <p style="margin: 0 0 28px;">Because if misogyny is just hatred &mdash; if it only lives inside the hearts of overtly hostile men &mdash; then most of us should be fine. The men in our lives don't hate us. Our fathers, partners, brothers, friends &mdash; they're not walking around seething with contempt for women. And yet something is still happening. Something is still shaping our choices, our sense of what we're allowed to want, the voice in our heads that tells us not to be too much.</p>
+    <p style="margin: 0 0 28px;">If it's not hatred, what is it?</p>
+  </div>
+
+  <div style="text-align: center; margin: 40px 0; color: #D4CFC8; letter-spacing: 0.3em;">&middot; &middot; &middot;</div>
+
+  <div class="essay-text" style="font-family: 'Cormorant Garamond', serif; font-size: 19.5px; color: #2C2C2C; line-height: 1.85;">
+    <p style="margin: 0 0 28px;">This is where Devon introduced the idea that genuinely rewired my thinking.</p>
+    <p style="margin: 0 0 28px;">Kate Manne is a philosopher at Cornell University, and her reconceptualisation of misogyny is one of the most significant contributions to feminist thought in the last decade. Her argument, in its simplest form, is this: misogyny is not a feeling. It is a system.</p>
+    <p style="margin: 0 0 28px;">Not an attitude held by individuals. A mechanism of social enforcement.</p>
+    <p style="margin: 0 0 28px;">Misogyny, in Manne's framework, is what happens when a woman steps outside the role that patriarchy has assigned her &mdash; and the world pushes back. It doesn't require anyone to consciously hate women. It doesn't require a villain. It operates through structures, norms, expectations, and consequences so deeply embedded in how society functions that most of us don't see them. We just feel them.</p>
+    <p style="margin: 0 0 28px;">Devon gave an example that made me put my pen down.</p>
+    <p style="margin: 0 0 28px;">A woman who is ambitious in her career is not punished by a man who hates women. She's punished by a system that expects women to be communal, supportive, and self-sacrificing &mdash; and penalises deviation. The penalty might come from a male boss. It might come from a female colleague. It might come from her own internal voice. The source doesn't matter. The mechanism is the same: compliance is rewarded, deviation is punished.</p>
+    <p style="margin: 0 0 28px;">That shift &mdash; from misogyny as hatred to misogyny as enforcement &mdash; changes everything. It stops being about bad men. It starts being about the water we're all swimming in.</p>
+  </div>
+
+  <div class="pull-quote" style="margin: 40px 0; padding: 32px 0 32px 28px; border-left: 3px solid #C2533A;">
+    <div style="font-family: 'Playfair Display', serif; font-size: 14px; color: #C2533A; margin-bottom: 4px;">&mdash;</div>
+    <p style="font-family: 'Playfair Display', serif; font-size: 24px; color: #2C2C2C; line-height: 1.45; margin: 0; max-width: 520px;">It doesn't require anyone to consciously hate women. It doesn't require a villain. It operates through structures so deeply embedded in how society functions that most of us don't see them. We just feel them.</p>
+  </div>
+
+  <div class="essay-text" style="font-family: 'Cormorant Garamond', serif; font-size: 19.5px; color: #2C2C2C; line-height: 1.85;">
+    <p style="margin: 0 0 28px;">I want to tell you something personal here, because I think it matters.</p>
+    <p style="margin: 0 0 28px;">My default position, for most of my adult life, has been to blame men. I'm not proud of that instinct exactly &mdash; but I'm not going to dress it up either. When I see misogyny operating in the world, my first thought, almost every time, is: there's a man behind this.</p>
+    <p style="margin: 0 0 28px;">And sometimes there is.</p>
+    <p style="margin: 0 0 28px;">But Devon's lecture forced me to sit with something considerably more uncomfortable: the system doesn't need men to enforce it. It has women for that too.</p>
+    <p style="margin: 0 0 28px;">Internalised misogyny. The phrase gets thrown around a lot, often as an accusation &mdash; as if it's a personal failing, something to be ashamed of. But what Devon showed us, through the work of de Beauvoir, bell hooks, and others, is that it isn't a failing at all. It's a feature of the system. If misogyny is a mechanism that enforces compliance, then of course women participate in it. We were trained to. We were rewarded for it. The woman who polices another woman's ambition, appearance, choices, tone &mdash; she isn't broken. She's doing exactly what the system taught her to do.</p>
+    <p style="margin: 0 0 28px;">That landed hard. Because I recognised it. Not just in other women. In myself.</p>
+    <p style="margin: 0 0 28px;">The times I've quietly judged a woman for being too visible. The times I've felt that flicker &mdash; not quite admiration &mdash; when a woman was loud and unapologetic and took up all the space in the room. That flicker isn't personal. It's the system, running through me. And the only way to interrupt it is to see it clearly.</p>
+  </div>
+
+  <div style="text-align: center; margin: 40px 0; color: #D4CFC8; letter-spacing: 0.3em;">&middot; &middot; &middot;</div>
+
+  <div class="essay-text" style="font-family: 'Cormorant Garamond', serif; font-size: 19.5px; color: #2C2C2C; line-height: 1.85;">
+    <p style="margin: 0 0 28px;">Devon didn't leave it there &mdash; and this is what I think separates genuinely expert-led learning from everything else. She gave us the full picture, including the critiques.</p>
+    <p style="margin: 0 0 28px;">Not everyone agrees with Manne's framework. Some philosophers and psychologists argue that you can't strip the emotional and psychological dimensions out of misogyny entirely &mdash; that affect matters, that the lived experience of hostility and contempt is real and shouldn't be theorised away. Devon laid these counterarguments out with genuine rigour. She didn't dismiss them. She let us sit in the tension.</p>
+    <p style="margin: 0 0 28px;">Because the tension is where the learning actually happens.</p>
+    <p style="margin: 0 0 28px;">She also took us through Judith Butler on gender as performance, Sylvia Walby on patriarchy as a system of social structures rather than a single monolithic force, and bell hooks' insistence that feminism must account for race and class if it's to account for anything at all. Each thinker added a layer. Each layer complicated the picture. By the end, what had started as a single word &mdash; misogyny &mdash; had become a map of interconnected systems, theories, and questions I genuinely didn't have before I walked in.</p>
+  </div>
+
+  <div style="text-align: center; margin: 40px 0; color: #D4CFC8; letter-spacing: 0.3em;">&middot; &middot; &middot;</div>
+
+  <div class="essay-text" style="font-family: 'Cormorant Garamond', serif; font-size: 19.5px; color: #2C2C2C; line-height: 1.85;">
+    <p style="margin: 0 0 28px;">There's a moment in every lecture where I think: this is exactly why I built this.</p>
+    <p style="margin: 0 0 28px;">For Devon's lecture, it came about forty minutes in. She was explaining how misogyny operates not just through punishment but through the giving and withholding of approval &mdash; how women are rewarded with warmth and belonging when they conform, and met with a subtle, barely-nameable coldness when they don't. And she said something like: <em>the most effective enforcement doesn't feel like enforcement at all. It feels like love.</em></p>
+    <p style="margin: 0 0 28px;">The room went quiet.</p>
+    <p style="margin: 0 0 28px;">Because every woman in that room recognised it. Not as theory. As the actual texture of their lives. The approval that comes when you make yourself smaller. The warmth that arrives when you accommodate. The chill &mdash; slight, deniable, but unmistakable &mdash; when you don't.</p>
+    <p style="margin: 0 0 28px;">That's what misogyny looks like when you stop seeing it as hatred and start seeing it as architecture. It looks like the shape of your days. It looks like the choices you think you're making freely. It looks like the voice in your head that says <em>don't be too much</em> &mdash; and sounds exactly like your own.</p>
+  </div>
+
+  <div style="text-align: center; margin: 40px 0; color: #D4CFC8; letter-spacing: 0.3em;">&middot; &middot; &middot;</div>
+
+  <div class="essay-text" style="font-family: 'Cormorant Garamond', serif; font-size: 19.5px; color: #2C2C2C; line-height: 1.85;">
+    <p style="margin: 0 0 28px;">I said at the start that Devon dismantled what I thought I knew. I want to be specific about what changed.</p>
+    <p style="margin: 0 0 28px;">Before this lecture, misogyny was something I pointed at. Out there &mdash; in politics, in the news, in the behaviour of men who should know better. I could name it. I could be angry about it. But the anger had nowhere useful to go.</p>
+    <p style="margin: 0 0 28px;">After this lecture, misogyny is something I can see structurally. I can trace its mechanics. I can notice when I'm participating in it &mdash; enforcing expectations on other women, or on myself, that I never consciously chose. I can hold a framework that explains why a woman who has never met an overtly hostile man can still feel the full weight of a system that wasn't designed with her in mind.</p>
+    <p style="margin: 0 0 28px;">That's the difference between knowing a word and understanding a concept. And it's the difference between a lecture that informs you and one that changes how you see.</p>
+    <p style="margin: 0 0 28px;">I started this by admitting my instinct has always been to blame men. That instinct hasn't disappeared. But something has been added to it &mdash; a wider lens, a structural understanding, a set of questions that are more useful than the anger alone.</p>
+    <p style="margin: 0 0 28px;">Because anger tells you something is wrong. A framework shows you how it works. And once you can see how it works, you can start to see where you can interrupt it &mdash; not just by confronting the men who enforce it, but by catching the moments when you enforce it on yourself.</p>
+    <p style="margin: 0 0 28px;">That might be the most uncomfortable lecture I've ever sat in.</p>
+    <p style="margin: 0 0 0;">It was also, without question, the most important.</p>
+  </div>
+
+  <div style="margin: 48px 0 40px; display: flex; align-items: center; gap: 12px;">
+    <div style="width: 32px; height: 2px; background: #1B4B4A;"></div>
+    <div style="width: 6px; height: 6px; border-radius: 50%; background: #C2533A;"></div>
+  </div>
+</div>
+
+<div style="background: #2C2C2C; padding: 40px; text-align: center;">
+  <div style="font-family: 'Playfair Display', serif; font-size: 16px; color: #F5EDE0; margin-bottom: 6px;">Degree of Interest</div>
+  <div style="width: 20px; height: 1.5px; background: #C2533A; margin: 0 auto 10px;"></div>
+  <div style="font-size: 10px; color: #8A837A; letter-spacing: 0.08em; margin-bottom: 16px;">THE MARGINS &mdash; THE LENS SERIES</div>
+  <div style="font-size: 11px; color: #8A837A; opacity: 0.5;">&copy; 2026 Degree of Interest. All rights reserved.</div>
+</div>
+
+</body>
+</html>
